@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Self-Hosted Git Site — Muse AI</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #0a0e1a; color: #e8e8e8; font-family: Georgia, 'Times New Roman', serif; line-height: 1.6; padding: 24px; }
+  .wrap { max-width: 760px; margin: 0 auto; }
+  h1 { font-size: 42px; line-height: 1.1; color: #6d5efc; margin-bottom: 8px; }
+  h2 { font-size: 26px; color: #00e5ff; margin: 32px 0 10px; border-bottom: 1px solid #2a2f45; padding-bottom: 6px; }
+  p, li { font-size: 17px; color: #c9c9d4; }
+  p { margin-bottom: 14px; }
+  ul { padding-left: 22px; margin-bottom: 14px; }
+  li { margin-bottom: 6px; }
+  .tag { display: inline-block; background: #1a1f33; border: 1px solid #6d5efc; color: #b7adff; border-radius: 20px; padding: 3px 12px; font-size: 13px; margin: 0 6px 6px 0; font-family: Arial, sans-serif; }
+  .pick { background: #141a2e; border: 1px solid #00e5ff; border-radius: 10px; padding: 18px; margin: 20px 0; }
+  .pick strong { color: #00e5ff; font-size: 20px; }
+  .foot { margin-top: 40px; padding-top: 16px; border-top: 1px solid #2a2f45; font-size: 14px; color: #8888a0; font-family: Arial, sans-serif; }
+  a { color: #00e5ff; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Self-Hosted Git Site</h1>
+  <p>Your own git site. No GitHub rules, no bans, no spammy flags, no one taking your repos down. Your code lives on your server, behind your domain, under your control.</p>
+  <p>
+    <span class="tag">Forgejo</span><span class="tag">Gitea</span><span class="tag">Oracle Free Tier</span><span class="tag">Cloudflare Tunnel</span><span class="tag">$0 / month</span>
+  </p>
+
+  <div class="pick">
+    <strong>The pick: Forgejo</strong>
+    <p>Version 17.0.2 stable, LTS 15.0.12 supported to July 15, 2027. Single Go binary, 256 MB minimum, about 100 to 150 MB idle. Built-in Actions, one-click migration from GitHub, GitLab, and Gitea. No AI ban on your own instance, no repo cap. Gitea is the near-tie runner-up.</p>
+  </div>
+
+  <h2>The free stack</h2>
+  <ul>
+    <li><strong>Oracle Always Free:</strong> 2 OCPU, 12 GB RAM, 200 GB disk, 10 TB outbound.</li>
+    <li><strong>Forgejo 15 LTS in Docker + SQLite.</strong> No separate database for solo use.</li>
+    <li><strong>Cloudflare Tunnel, free.</strong> No open ports.</li>
+    <li><strong>Domain:</strong> a subdomain you own costs $0. A new .com runs about $11.17 a year.</li>
+  </ul>
+
+  <h2>What moves over</h2>
+  <p>Migration transfers code, branches, tags, issues, pull requests, labels, milestones, releases, wiki, and LFS. It does not transfer stars, watchers, fork networks, branch protection, webhooks, secrets, Actions secrets, Discussions, or Projects. CI must be rewritten.</p>
+
+  <h2>Backup</h2>
+  <p>Stop Forgejo before backing up. Back up the data directory and the database at the same moment. Guard <em>app.ini</em> and the <em>SECRET_KEY</em> like passwords.</p>
+
+  <h2>Full guide</h2>
+  <p>Read <a href="SELF-HOSTING-GUIDE.md">SELF-HOSTING-GUIDE.md</a> in this repo for the full comparison, install steps, migration details, and gotchas.</p>
+
+  <div class="foot">
+    <p>Built for Git-FED's Muse AI projects. Self-hosted git research, Dec 8, 2026. Check out Muse, your personal AI agent. Code: 5F2V31 — https://muse.ai/join</p>
+  </div>
+</div>
+</body>
+</html>
