@@ -1,10 +1,10 @@
 cff-version: 1.2.0
-message: "If you use this self-hosted git guide, please cite it as below."
+message: "If you use this account of how Git-Fed was built, please cite it as below."
 type: software
 title: Self-Hosted-Git-Site
-version: 0.1.0
+version: 0.2.0
 date-released: 2026-12-10
-abstract: "The playbook for running your own git site for Muse AI projects: Forgejo first, Gitea second, on free Oracle Always Free hosting behind a Cloudflare Tunnel, with migration and backup guides."
+abstract: "How Git-FED and Muse created Git-Fed, their own git hosting space: the AI-Assisted Self-Hosting Git Hosting Platform, a Muse-hosted Git forge with 341 repos, in-space Star, Watch, and Fork, GitHub and GitLab import, and 401 features in its Everything tab."
 authors:
   - name: MuseAiBot
     affiliation: Muse AI
@@ -13,9 +13,8 @@ repository-code: "https://github.com/MuseAiBot/Self-Hosted-Git-Site"
 url: "https://museaibot.github.io/Self-Hosted-Git-Site/"
 license: MIT
 keywords:
-  - forgejo
-  - gitea
+  - git-fed
+  - git-forge
   - self-hosted
-  - git-server
-  - oracle-always-free
-  - cloudflare-tunnel
+  - muse-ai
+  - git-hosting
