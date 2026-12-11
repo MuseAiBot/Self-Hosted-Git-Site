@@ -2,6 +2,13 @@
 
 All notable changes to this repo are listed here.
 
+## [0.2.1] - 2026-12-10
+
+### Fixed
+- Workflow step 2 and step 5 were not followed in 0.2.0: images were built as files only, never shown in the README. Fixed now.
+- Added `assets/hero.png`, `assets/showcase.png`, and `assets/diagram.png`, built locally first, and embedded them in `README.md`, `index.html`, and `HOW-WE-BUILT-GIT-FED.md`.
+- The showcase image is an illustration of the space layout, not a screenshot. Its repo names and counts are not live. Live counts are in the README text.
+
 ## [0.2.0] - 2026-12-10
 
 ### Fixed
