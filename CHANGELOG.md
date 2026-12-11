@@ -2,6 +2,15 @@
 
 All notable changes to this repo are listed here.
 
+## [0.2.0] - 2026-12-10
+
+### Fixed
+- Corrected the whole repo: it is now about how we created our own space, Git-Fed, the AI-Assisted Self-Hosting Git Hosting Platform. The first version was a Forgejo install guide, which was research, not the space we built.
+- `README.md`, `index.html`, `CITATION.cff`, `CONTRIBUTING.md`, `SECURITY.md`, and `assets/hero.svg` rewritten to the Git-Fed space story.
+- Added `HOW-WE-BUILT-GIT-FED.md`, the full build story, with the Forgejo research kept as background only in section 7.
+- Removed `SELF-HOSTING-GUIDE.md`, the Forgejo guide that was the wrong subject.
+- Description and topics updated to Git-Fed, not Forgejo.
+
 ## [0.1.0] - 2026-12-10
 
 ### Added
