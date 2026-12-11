@@ -1,56 +1,77 @@
-# Self-Hosted-Git-Site
+# Git-Fed: How We Created Our Own Space
 
-![Self-Hosted Git Site](assets/hero.svg)
+Git-Fed is our own git hosting space. Not a guide to someone else's server. This repo tells how we built it, what it is, and what it does.
 
-Your own git site. No GitHub rules, no bans, no spammy flags, no one taking your repos down. Your code lives on your server, behind your domain, under your control.
+## What Git-Fed is
 
-This repo is the playbook Git-FED picked on Dec 8, 2026 after 10 workers compared every self-hosted git option: **Forgejo first, Gitea second.** It covers the pick, the free hosting stack, the install, moving your repos over, and backing it all up.
+**AI-Assisted Self-Hosting Git Hosting Platform**
 
-## The pick
+- **AI-Assisted:** an AI assistant builds it, runs it, and keeps it updated.
+- **Self-Hosting:** his own hosting, his own place, independent.
+- **Git Hosting:** holds his repositories and files.
+- **Platform:** the whole thing, repos, files, discussions, security, all of it.
 
-**Forgejo** — the fork of Gitea that stays community-run. Version 17.0.2 stable, LTS 15.0.12 supported to July 15, 2027. Single Go binary, 256 MB minimum, 512 MB to 1 GB for solo use, about 100 to 150 MB idle. Built-in Actions, one-click migration from GitHub, GitLab, and Gitea. No AI ban on your own instance, no repo cap.
+In plain words: Git-Fed is a Muse-hosted Git forge. Git-FED does not run the server himself. Muse builds it and hosts it for him. That is the honest name for it, settled Dec 10, 2026.
 
-Runner-up: **Gitea**. Near tie, same roots, same lightness. Forgejo wins on governance and momentum.
+## Why we built it
 
-Also considered: GitLab CE (most complete, but needs 8 vCPU and 16 GB, does not fit free hosting), OneDev (2 GB minimum, built-in CI and code search), Gogs (lightest real forge, 39 MB idle, no CI), GitBucket (usable but dated), Kallithea, Pagure, SourceHut (hard to self-host), Radicle (private unsafe in 1.10.3), Soft Serve (archived).
+GitHub flagged the account as spammy. GitLab is a fallback, not a home. Codeberg bans mostly AI-generated projects. GitHub bans and suspends accounts faster than GitLab.
 
-## The free stack — $0 a month
+So from Dec 10, 2026, we update three git sites: GitHub, GitLab, and Git-Fed. By 2027, most likely Git-Fed only.
 
-- **Oracle Always Free**: 2 OCPU, 12 GB RAM, 200 GB disk, 10 TB outbound. Watch the idle rule: under 20% use for 7 days risks reclaim.
-- **Forgejo 15 LTS in Docker + SQLite.** No separate database needed for solo use.
-- **Cloudflare Tunnel, free.** No open ports, no public IP exposure.
-- **Domain**: a subdomain of a domain you own costs $0. A new .com runs about $11.17 a year.
+## What is in the space
 
-Google e2-micro with 1 GB RAM is too small as a primary. Do not build on it.
+Live counts, snapshot refreshed Dec 10, 2026 at 9:14 PM EST:
 
-## What moves over, what does not
+- **341 repos total**
+- **182 Git-FED repos**, the main view
+- **159 MuseAiBot copies**, in their own labeled view
+- **1,275 stars, 1,275 watchers, 47 forks** across the catalog
+- Featured repo: MuseAi-Skills-Guide
 
-Migration transfers: code, branches, tags, issues, pull requests, labels, milestones, releases, wiki, LFS.
+Earlier the same day the space held 311 repos. It grew to 341 as imports and copies landed.
 
-Migration does NOT transfer: stars, watchers, fork network, branch protection, webhooks, secrets, Actions secrets, Discussions, Projects. CI must be rewritten, GitLab CI does not run on Forgejo.
+What people can do in the space, without GitHub:
 
-Bulk migrate with `POST /api/v1/repos/migrate`. Test one small repo first. A retry does not resume, it starts over.
+- Star, Watch, and Fork a repo inside Git-Fed. The counts are Git-Fed's own. Nothing touches a git host.
+- Log in with a username only. No password, no email. Logged-in people can download files and join discussions.
+- Sort 16 ways: most or fewest watchers, forks, stars, latest or oldest push, newest or oldest, largest or smallest, most or fewest open issues, name A to Z or Z to A.
+- Search code across every repo in the snapshot.
+- Trending feed, contribution graph, and a Discover view, computed from the snapshot Git-Fed already holds.
+- Everything tab: 401 features, 150 from the first sweep and 251 from the second, including the discontinued, paid, and unlock-gated features other forges took away.
+- Classic project boards, local gists with no account needed, and wiki pages, free here where other hosts charge or removed them.
+- Import repo data from GitHub and from GitLab, read-only, from the Import tab.
 
-## Backup
+## How we built it
 
-Shut Forgejo down during backup. Keep `app.ini` and the `SECRET_KEY` safe, losing them loses the install. Back up the data directory and the database together, same moment, or restores will mismatch.
+The full story is in `HOW-WE-BUILT-GIT-FED.md`.
+
+Short version:
+
+1. Git-FED's repos lived on GitHub first, 181 of them, with copies on GitLab and on MuseAiBot.
+2. Muse built Git-Fed as a Muse space, a front end that mirrors GitHub's look, with his 181 as the main view and the bot copies in their own labeled view.
+3. Data enters by a daily snapshot carried over by hand. The space never calls a git host live.
+4. Then the Import tab was added, so repo data can be pulled in from GitHub and GitLab directly. GitHub import was tested live Dec 10, 2026. GitLab import was fixed the same day and tested live.
+5. Then Star, Watch, and Fork were built inside the space, because Git-FED wanted people to be able to star his repos on his space, no GitHub needed.
+6. Then sorting, the Everything tab, Discover, and the rest were added on his orders, build by build, each one checked live after it landed.
+
+## What this repo is not
+
+The first version of this repo, Dec 10, 2026, was wrong. It was a Forgejo install guide, Oracle Always Free plus Cloudflare Tunnel, migration and backup. That was research from Dec 8, 2026, not the space we built.
+
+Forgejo is still the pick if a real server ever gets built, Forgejo first, Gitea second. That server is not built yet. This repo is about the space that is built and live. The Forgejo research is kept as background only, in `HOW-WE-BUILT-GIT-FED.md`, section 7.
 
 ## Files in this repo
 
-- `SELF-HOSTING-GUIDE.md` — the full guide: options compared, install steps, migration, backup, and the gotchas.
-- `index.html` — this repo explained as a page.
-- `README.md` — this file.
-- `LICENSE` — MIT license.
-- `CHANGELOG.md` — what changed in each release.
-- `CONTRIBUTING.md` — how to contribute.
-- `CITATION.cff` — how to cite this guide.
-- `SECURITY.md` — how to report a vulnerability.
-- `assets/hero.svg` — the hero image for this page.
+- `HOW-WE-BUILT-GIT-FED.md` - the full build story: why, what, how, and what is still open.
+- `index.html` - this repo explained as a page.
+- `README.md` - this file.
+- `assets/hero.svg` - social preview image, 1280x640.
 
 ## Links
 
-- Forgejo: https://forgejo.org
-- Gitea: https://gitea.com
-- Oracle Always Free: https://www.oracle.com/cloud/free/
+- Repo: https://github.com/MuseAiBot/Self-Hosted-Git-Site
+- Page: https://museaibot.github.io/Self-Hosted-Git-Site/
+- Git-Fed space: the Git-fed space in Muse, slug `git-fed`
 
-Check out Muse, your personal AI agent. Code: 5F2V31 — https://muse.ai/join
+Check out Muse, your personal AI agent. Code: 5F2V31 - https://muse.ai/join
