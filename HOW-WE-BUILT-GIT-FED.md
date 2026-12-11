@@ -1,5 +1,7 @@
 # How We Built Git-Fed
 
+![How Git-Fed was built](assets/diagram.png)
+
 How Git-FED and Muse built our own git hosting space, step by step, with the dates and the numbers as they were.
 
 ## 1. The problem
