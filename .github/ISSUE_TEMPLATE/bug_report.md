@@ -1,6 +1,6 @@
 ---
 name: Bug report
-about: Something in the Self-Hosted-Git-Site guide is wrong or unclear
+about: Something in the Git-Fed build story is wrong or unclear
 title: ""
 labels: bug
 assignees: ""
