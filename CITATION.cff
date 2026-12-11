@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this self-hosted git guide, please cite it as below."
+type: software
+title: Self-Hosted-Git-Site
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "The playbook for running your own git site for Muse AI projects: Forgejo first, Gitea second, on free Oracle Always Free hosting behind a Cloudflare Tunnel, with migration and backup guides."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/Self-Hosted-Git-Site"
+url: "https://museaibot.github.io/Self-Hosted-Git-Site/"
+license: MIT
+keywords:
+  - forgejo
+  - gitea
+  - self-hosted
+  - git-server
+  - oracle-always-free
+  - cloudflare-tunnel
