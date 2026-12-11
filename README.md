@@ -1,5 +1,7 @@
 # Git-Fed: How We Created Our Own Space
 
+![Git-Fed hero](assets/hero.png)
+
 Git-Fed is our own git hosting space. Not a guide to someone else's server. This repo tells how we built it, what it is, and what it does.
 
 ## What Git-Fed is
@@ -20,6 +22,10 @@ GitHub flagged the account as spammy. GitLab is a fallback, not a home. Codeberg
 So from Dec 10, 2026, we update three git sites: GitHub, GitLab, and Git-Fed. By 2027, most likely Git-Fed only.
 
 ## What is in the space
+
+![Git-Fed space showcase](assets/showcase.png)
+
+The image above is an illustration of the space layout, not a screenshot. The repo names and counts in it are not live. The live counts are below.
 
 Live counts, snapshot refreshed Dec 10, 2026 at 9:14 PM EST:
 
@@ -44,6 +50,8 @@ What people can do in the space, without GitHub:
 
 ## How we built it
 
+![How Git-Fed was built](assets/diagram.png)
+
 The full story is in `HOW-WE-BUILT-GIT-FED.md`.
 
 Short version:
@@ -66,6 +74,9 @@ Forgejo is still the pick if a real server ever gets built, Forgejo first, Gitea
 - `HOW-WE-BUILT-GIT-FED.md` - the full build story: why, what, how, and what is still open.
 - `index.html` - this repo explained as a page.
 - `README.md` - this file.
+- `assets/hero.png` - hero image, shown at the top of this README.
+- `assets/showcase.png` - illustration of the space layout.
+- `assets/diagram.png` - diagram of how Git-Fed was built.
 - `assets/hero.svg` - social preview image, 1280x640.
 
 ## Links
