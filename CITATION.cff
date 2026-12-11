@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this account of how Git-Fed was built, please cite it as below."
 type: software
 title: Self-Hosted-Git-Site
-version: 0.2.0
+version: 0.2.1
 date-released: 2026-12-10
 abstract: "How Git-FED and Muse created Git-Fed, their own git hosting space: the AI-Assisted Self-Hosting Git Hosting Platform, a Muse-hosted Git forge with 341 repos, in-space Star, Watch, and Fork, GitHub and GitLab import, and 401 features in its Everything tab."
 authors:
