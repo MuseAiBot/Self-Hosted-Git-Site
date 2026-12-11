@@ -1,5 +1,7 @@
 # Self-Hosted-Git-Site
 
+![Self-Hosted Git Site](assets/hero.svg)
+
 Your own git site. No GitHub rules, no bans, no spammy flags, no one taking your repos down. Your code lives on your server, behind your domain, under your control.
 
 This repo is the playbook Git-FED picked on Dec 8, 2026 after 10 workers compared every self-hosted git option: **Forgejo first, Gitea second.** It covers the pick, the free hosting stack, the install, moving your repos over, and backing it all up.
@@ -38,6 +40,12 @@ Shut Forgejo down during backup. Keep `app.ini` and the `SECRET_KEY` safe, losin
 - `SELF-HOSTING-GUIDE.md` — the full guide: options compared, install steps, migration, backup, and the gotchas.
 - `index.html` — this repo explained as a page.
 - `README.md` — this file.
+- `LICENSE` — MIT license.
+- `CHANGELOG.md` — what changed in each release.
+- `CONTRIBUTING.md` — how to contribute.
+- `CITATION.cff` — how to cite this guide.
+- `SECURITY.md` — how to report a vulnerability.
+- `assets/hero.svg` — the hero image for this page.
 
 ## Links
 
