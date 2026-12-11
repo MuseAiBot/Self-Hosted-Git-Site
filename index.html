@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Self-Hosted Git Site — Muse AI</title>
+<title>Git-Fed: How We Created Our Own Space</title>
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body { background: #0a0e1a; color: #e8e8e8; font-family: Georgia, 'Times New Roman', serif; line-height: 1.6; padding: 24px; }
@@ -17,43 +17,63 @@
   .tag { display: inline-block; background: #1a1f33; border: 1px solid #6d5efc; color: #b7adff; border-radius: 20px; padding: 3px 12px; font-size: 13px; margin: 0 6px 6px 0; font-family: Arial, sans-serif; }
   .pick { background: #141a2e; border: 1px solid #00e5ff; border-radius: 10px; padding: 18px; margin: 20px 0; }
   .pick strong { color: #00e5ff; font-size: 20px; }
+  .num { display: inline-block; background: #141a2e; border: 1px solid #2a2f45; border-radius: 10px; padding: 12px 16px; margin: 0 8px 8px 0; font-family: Arial, sans-serif; }
+  .num b { display: block; font-size: 28px; color: #00e5ff; }
+  .num span { font-size: 13px; color: #c9c9d4; }
   .foot { margin-top: 40px; padding-top: 16px; border-top: 1px solid #2a2f45; font-size: 14px; color: #8888a0; font-family: Arial, sans-serif; }
   a { color: #00e5ff; }
 </style>
 </head>
 <body>
 <div class="wrap">
-  <h1>Self-Hosted Git Site</h1>
-  <img src="assets/hero.svg" alt="Self-Hosted Git Site: Forgejo first, Gitea second, on free Oracle hosting behind a Cloudflare Tunnel" style="width:100%;border-radius:10px;margin:12px 0;">
-  <p>Your own git site. No GitHub rules, no bans, no spammy flags, no one taking your repos down. Your code lives on your server, behind your domain, under your control.</p>
+  <h1>Git-Fed: How We Created Our Own Space</h1>
+  <p>Our own git hosting space. Not a guide to someone else's server. This is how Git-FED and Muse built it, what it is, and what it does.</p>
   <p>
-    <span class="tag">Forgejo</span><span class="tag">Gitea</span><span class="tag">Oracle Free Tier</span><span class="tag">Cloudflare Tunnel</span><span class="tag">$0 / month</span>
+    <span class="tag">AI-Assisted</span><span class="tag">Self-Hosting</span><span class="tag">Git Hosting</span><span class="tag">Platform</span><span class="tag">Muse-hosted Git forge</span>
   </p>
 
   <div class="pick">
-    <strong>The pick: Forgejo</strong>
-    <p>Version 17.0.2 stable, LTS 15.0.12 supported to July 15, 2027. Single Go binary, 256 MB minimum, about 100 to 150 MB idle. Built-in Actions, one-click migration from GitHub, GitLab, and Gitea. No AI ban on your own instance, no repo cap. Gitea is the near-tie runner-up.</p>
+    <strong>AI-Assisted Self-Hosting Git Hosting Platform</strong>
+    <p>AI-Assisted: an AI assistant builds it, runs it, and keeps it updated. Self-Hosting: his own hosting, his own place, independent. Git Hosting: holds his repositories and files. Platform: the whole thing, repos, files, discussions, security, all of it.</p>
+    <p>In plain words: a Muse-hosted Git forge. Git-FED does not run the server himself. Muse builds it and hosts it for him.</p>
   </div>
 
-  <h2>The free stack</h2>
+  <h2>Why we built it</h2>
+  <p>GitHub flagged the account as spammy. GitLab is a fallback, not a home. Codeberg bans mostly AI-generated projects. GitHub bans and suspends accounts faster than GitLab.</p>
+  <p>From Dec 10, 2026, we update three git sites: GitHub, GitLab, and Git-Fed. By 2027, most likely Git-Fed only.</p>
+
+  <h2>What is in the space</h2>
+  <p>Snapshot refreshed Dec 10, 2026 at 9:14 PM EST.</p>
+  <div>
+    <span class="num"><b>341</b><span>repos total</span></span>
+    <span class="num"><b>182</b><span>Git-FED repos</span></span>
+    <span class="num"><b>159</b><span>MuseAiBot copies</span></span>
+    <span class="num"><b>1,275</b><span>stars</span></span>
+    <span class="num"><b>47</b><span>forks</span></span>
+  </div>
+  <p>Featured repo: MuseAi-Skills-Guide. Earlier the same day the space held 311 repos.</p>
+
+  <h2>What people can do here, without GitHub</h2>
   <ul>
-    <li><strong>Oracle Always Free:</strong> 2 OCPU, 12 GB RAM, 200 GB disk, 10 TB outbound.</li>
-    <li><strong>Forgejo 15 LTS in Docker + SQLite.</strong> No separate database for solo use.</li>
-    <li><strong>Cloudflare Tunnel, free.</strong> No open ports.</li>
-    <li><strong>Domain:</strong> a subdomain you own costs $0. A new .com runs about $11.17 a year.</li>
+    <li><strong>Star, Watch, and Fork inside Git-Fed.</strong> The counts are Git-Fed's own. Nothing touches a git host.</li>
+    <li><strong>Log in with a username only.</strong> No password, no email. Logged-in people can download files and join discussions.</li>
+    <li><strong>Sort 16 ways:</strong> watchers, forks, stars, push date, age, size, open issues, name.</li>
+    <li><strong>Search code</strong> across every repo, plus a Trending feed and contribution graph.</li>
+    <li><strong>Everything tab:</strong> 401 features, including the discontinued, paid, and unlock-gated ones other forges took away.</li>
+    <li><strong>Import from GitHub and GitLab,</strong> read-only, from the Import tab.</li>
   </ul>
 
-  <h2>What moves over</h2>
-  <p>Migration transfers code, branches, tags, issues, pull requests, labels, milestones, releases, wiki, and LFS. It does not transfer stars, watchers, fork networks, branch protection, webhooks, secrets, Actions secrets, Discussions, or Projects. CI must be rewritten.</p>
+  <h2>How we built it</h2>
+  <p>His 181 repos lived on GitHub first, with copies on GitLab and MuseAiBot. Muse built Git-Fed as a Muse space, his 181 as the main view, the bot copies in their own labeled view. Data enters by a daily snapshot carried over by hand. The space never calls a git host live. Then the Import tab, then Star, Watch, and Fork in the space, then sorting, the Everything tab, and Discover, build by build, each one checked live after it landed.</p>
 
-  <h2>Backup</h2>
-  <p>Stop Forgejo before backing up. Back up the data directory and the database at the same moment. Guard <em>app.ini</em> and the <em>SECRET_KEY</em> like passwords.</p>
+  <h2>What this is not</h2>
+  <p>The first version of this repo was a Forgejo install guide. That was research from Dec 8, 2026, not the space we built. Forgejo is still the pick if a real server ever gets built, Forgejo first, Gitea second. That server is not built yet. This repo is about the space that is built and live.</p>
 
-  <h2>Full guide</h2>
-  <p>Read <a href="SELF-HOSTING-GUIDE.md">SELF-HOSTING-GUIDE.md</a> in this repo for the full comparison, install steps, migration details, and gotchas.</p>
+  <h2>Full story</h2>
+  <p>Read <a href="HOW-WE-BUILT-GIT-FED.md">HOW-WE-BUILT-GIT-FED.md</a> in this repo for the full build story, the open gaps, and the Forgejo background.</p>
 
   <div class="foot">
-    <p>Built for Git-FED's Muse AI projects. Self-hosted git research, Dec 8, 2026. Check out Muse, your personal AI agent. Code: 5F2V31 — https://muse.ai/join</p>
+    <p>Built for Git-FED's Muse AI projects. Git-Fed space, live Dec 10, 2026. Check out Muse, your personal AI agent. Code: 5F2V31 - https://muse.ai/join</p>
   </div>
 </div>
 </body>
