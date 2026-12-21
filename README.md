@@ -77,7 +77,6 @@ Forgejo is still the pick if a real server ever gets built, Forgejo first, Gitea
 - `assets/hero.png` - hero image, shown at the top of this README.
 - `assets/showcase.png` - illustration of the space layout.
 - `assets/diagram.png` - diagram of how Git-Fed was built.
-- `assets/hero.svg` - social preview image, 1280x640.
 
 ## Links
 
